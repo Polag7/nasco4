@@ -1,0 +1,1086 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateUrl='indie' b:templateVersion='1.3.0' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+  <head>
+    <meta charset="UTF-8"/>
+    <meta content='width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=5.0,viewport-fit=cover' name='viewport'/>
+    <title><data:blog.pageTitle/></title>
+    <b:include name='all-head-content'/>
+    
+    <!-- SEO Meta Tags -->
+    <meta content='NASCO - HALAL Certified FOOD-grade Industrial CLEANING &amp; HYGIENE Chemicals. Trusted Since 2006. Quality cleaning solutions for industrial hygiene and food safety.' name='description'/>
+    <meta content='NASCO, industrial cleaning chemicals, food grade chemicals, hygiene products, halal certified chemicals, cleaning solutions' name='keywords'/>
+    <meta content='NASCO Hygiene' name='author'/>
+    
+    <!-- Open Graph Meta Tags -->
+    <meta content='website' property='og:type'/>
+    <meta expr:content='data:blog.title' property='og:title'/>
+    <meta content='NSCO - FOOD-grade Industrial CLEANING &amp; HYGIENE Chemicals' property='og:description'/>
+    <meta expr:content='data:blog.url' property='og:url'/>
+    
+    <!-- Schema.org Structured Data -->
+    <script type='application/ld+json'>
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "NASCO",
+      "url": "<data:blog.homepageUrl/>",
+      "logo": "https://nscohygiene.com/logo.png",
+      "description": "HALAL Certified and FOOD-grade Industrial CLEANING & HYGIENE Chemicals",
+      "foundingDate": "2006",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+92-332-1444065",
+        "contactType": "Customer Service",
+        "email": "Nsco.pk@gmail.com",
+        "availableLanguage": ["en", "ur", "ar"]
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "PK",
+        "addressLocality": "Lahore, Faisalabad, Multan, Rawalpindi, Islamabad, Peshawar, Karachi"
+      }
+    }
+    </script>
+    
+    <style type='text/css'>/*<![CDATA[*/
+    /* CSS Reset & Base Styles */
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif;line-height:1.6;color:var(--text-color);background:var(--bg-color);transition:background .3s,color .3s;overflow-x:hidden}img{max-width:100%;height:auto;display:block;loading:lazy}a{text-decoration:none;color:inherit;transition:all .3s}button{cursor:pointer;border:none;background:none;font:inherit}ul{list-style:none}
+    
+    /* CSS Variables */
+    :root{--primary:#2563eb;--secondary:#10b981;--accent:#f59e0b;--bg-color:#fff;--text-color:#1f2937;--card-bg:#f9fafb;--border:#e5e7eb;--shadow:0 1px 3px rgba(0,0,0,.1);--shadow-lg:0 10px 25px rgba(0,0,0,.1);--header-height:70px}
+    [data-theme="dark"]{--bg-color:#111827;--text-color:#f9fafb;--card-bg:#1f2937;--border:#374151;--shadow:0 1px 3px rgba(0,0,0,.3);--shadow-lg:0 10px 25px rgba(0,0,0,.4)}
+    
+    /* RTL Support */
+    [dir="rtl"]{font-family:'Tajawal','Arial',sans-serif}[dir="rtl"] .container{direction:rtl}
+    
+    /* Header */
+    .header{position:fixed;top:0;left:0;width:100%;height:var(--header-height);background:var(--bg-color);box-shadow:var(--shadow);z-index:999;transition:all .3s}.header-inner{max-width:1400px;margin:0 auto;padding:0 20px;height:100%;display:flex;align-items:center;justify-content:space-between}.logo{font-size:24px;font-weight:700;color:var(--primary);white-space:nowrap}.logo span{color:var(--secondary)}.nav{display:flex;gap:30px;align-items:center}.nav a{font-weight:500;position:relative;padding:5px 0}.nav a:hover{color:var(--primary)}.nav a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:2px;background:var(--primary);transition:width .3s}.nav a:hover::after{width:100%}.theme-toggle{width:40px;height:40px;border-radius:50%;background:var(--card-bg);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .3s}.theme-toggle:hover{transform:scale(1.1)}.menu-btn{display:none;flex-direction:column;gap:5px;width:30px;cursor:pointer}.menu-btn span{height:3px;background:var(--text-color);border-radius:2px;transition:all .3s}
+    
+    /* Hero Section */
+    .hero{margin-top:var(--header-height);min-height:calc(100vh - var(--header-height));display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;text-align:center;padding:60px 20px}.hero-content h1{font-size:clamp(32px,5vw,64px);font-weight:800;margin-bottom:20px;line-height:1.2}.hero-content p{font-size:clamp(16px,2vw,24px);margin-bottom:30px;opacity:.95}.cta-btn{display:inline-block;padding:15px 40px;background:#fff;color:var(--primary);font-weight:700;border-radius:50px;box-shadow:var(--shadow-lg);transition:all .3s}.cta-btn:hover{transform:translateY(-3px);box-shadow:0 15px 35px rgba(0,0,0,.2)}
+    
+    /* Sections */
+    .section{padding:80px 20px}.container{max-width:1400px;margin:0 auto}.section-title{text-align:center;font-size:clamp(28px,4vw,42px);font-weight:700;margin-bottom:15px;color:var(--primary)}.section-subtitle{text-align:center;font-size:18px;color:var(--text-color);opacity:.8;margin-bottom:50px;max-width:700px;margin-left:auto;margin-right:auto}
+    
+    /* About */
+    .about-content{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;margin-top:40px}.about-card{background:var(--card-bg);padding:30px;border-radius:15px;box-shadow:var(--shadow);transition:all .3s}.about-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}.about-card h3{font-size:22px;margin-bottom:15px;color:var(--primary)}.about-card p{line-height:1.8}
+    
+    /* Features */
+    .features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}.feature-card{background:var(--card-bg);padding:25px;border-radius:12px;text-align:center;transition:all .3s;border:2px solid transparent}.feature-card:hover{border-color:var(--primary);transform:translateY(-5px)}.feature-icon{width:60px;height:60px;margin:0 auto 15px;background:var(--primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px}.feature-card h3{font-size:18px;margin-bottom:10px;color:var(--primary)}.feature-card p{font-size:14px;opacity:.85}
+    
+    /* Products */
+    .products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:25px;margin-top:40px}.product-card{background:var(--card-bg);border-radius:15px;overflow:hidden;box-shadow:var(--shadow);transition:all .3s;border:1px solid var(--border)}.product-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg)}.product-img{width:100%;height:280px;object-fit:contain;background:#fff;padding:15px}.product-info{padding:20px}.product-name{font-size:16px;font-weight:600;margin-bottom:12px;line-height:1.4;color:var(--text-color);min-height:48px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.whatsapp-btn{display:block;width:100%;padding:12px;background:#25d366;color:#fff;text-align:center;font-weight:600;border-radius:8px;transition:all .3s}.whatsapp-btn:hover{background:#20ba59;transform:scale(1.02)}
+    
+    /* Search */
+    .search-bar{max-width:600px;margin:0 auto 40px;position:relative}.search-input{width:100%;padding:15px 50px 15px 20px;border:2px solid var(--border);border-radius:50px;font-size:16px;background:var(--card-bg);color:var(--text-color);transition:all .3s}.search-input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(37,99,235,.1)}.search-btn{position:absolute;right:5px;top:50%;transform:translateY(-50%);width:40px;height:40px;background:var(--primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer}
+    
+    /* Testimonials */
+    .testimonials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px}.testimonial-card{background:var(--card-bg);padding:30px;border-radius:15px;box-shadow:var(--shadow);position:relative}.testimonial-card::before{content:'"';position:absolute;top:15px;left:20px;font-size:60px;color:var(--primary);opacity:.2;font-family:Georgia,serif}.testimonial-text{margin-bottom:20px;font-style:italic;line-height:1.8}.testimonial-author{font-weight:600;color:var(--primary)}.testimonial-role{font-size:14px;opacity:.7}
+    
+    /* Contact */
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}.contact-info{background:var(--card-bg);padding:40px;border-radius:15px;box-shadow:var(--shadow)}.contact-item{display:flex;gap:15px;margin-bottom:25px;align-items:start}.contact-icon{width:45px;height:45px;background:var(--primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}.contact-details h4{font-size:16px;margin-bottom:5px;color:var(--primary)}.contact-details p{opacity:.85}.contact-form{background:var(--card-bg);padding:40px;border-radius:15px;box-shadow:var(--shadow)}.form-group{margin-bottom:20px}.form-group label{display:block;margin-bottom:8px;font-weight:600}.form-group input,.form-group textarea{width:100%;padding:12px;border:2px solid var(--border);border-radius:8px;font-size:15px;background:var(--bg-color);color:var(--text-color);transition:all .3s}.form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--primary)}.form-group textarea{min-height:120px;resize:vertical}.submit-btn{width:100%;padding:15px;background:var(--primary);color:#fff;font-weight:700;border-radius:8px;transition:all .3s}.submit-btn:hover{background:var(--secondary);transform:translateY(-2px)}
+    
+    /* Footer */
+    .footer{background:var(--card-bg);padding:60px 20px 20px;border-top:1px solid var(--border)}.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px;margin-bottom:40px}.footer-col h3{font-size:20px;margin-bottom:20px;color:var(--primary)}.footer-col p,.footer-col li{margin-bottom:12px;opacity:.85;line-height:1.7}.footer-col a:hover{color:var(--primary)}.footer-bottom{text-align:center;padding-top:30px;border-top:1px solid var(--border);opacity:.7}
+    
+    /* Back to Top */
+    .back-to-top{position:fixed;bottom:30px;right:30px;width:50px;height:50px;background:var(--primary);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;visibility:hidden;transition:all .3s;z-index:998;box-shadow:var(--shadow-lg)}.back-to-top.show{opacity:1;visibility:visible}.back-to-top:hover{transform:translateY(-5px);background:var(--secondary)}
+    
+    /* Responsive */
+    @media(max-width:768px){.nav{position:fixed;top:var(--header-height);left:-100%;width:100%;height:calc(100vh - var(--header-height));background:var(--bg-color);flex-direction:column;padding:40px 20px;transition:left .3s;box-shadow:var(--shadow-lg)}.nav.active{left:0}.menu-btn{display:flex}.contact-grid{grid-template-columns:1fr}.hero-content h1{font-size:36px}.section{padding:50px 20px}}
+    @media(max-width:480px){.products-grid{grid-template-columns:1fr}.hero{padding:40px 15px}}
+    
+    /* Lazy Loading */
+    img[loading="lazy"]{opacity:0;transition:opacity .3s}img.loaded{opacity:1}
+    
+    /* Animations */
+    @keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+    .fade-in{animation:fadeIn .6s ease-out forwards}
+    
+    /* Print Styles */
+    @media print{.header,.footer,.back-to-top,.theme-toggle,.menu-btn,.cta-btn,.whatsapp-btn{display:none}}
+    /*]]>*/</style>
+  </head>
+  
+  <body>
+    <!-- Header -->
+    <header class='header'>
+      <div class='header-inner'>
+        <div class='logo'>NASCO<span>.</span></div>
+        <nav class='nav' id='nav'>
+          <a href='#home'>Home</a>
+          <a href='#about'>About</a>
+          <a href='#features'>Features</a>
+          <a href='#services'>Services</a>
+          <a href='#products'>Products</a>
+          <a href='#testimonials'>Testimonials</a>
+          <a href='#contact'>Contact</a>
+        </nav>
+        <div class='theme-toggle' id='themeToggle' onclick='toggleTheme()' aria-label='Toggle dark mode'>
+          <span id='themeIcon'>🌙</span>
+        </div>
+        <div class='menu-btn' id='menuBtn' onclick='toggleMenu()'>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class='hero' id='home'>
+      <div class='hero-content'>
+        <h1>NASCO - FOOD-grade Industrial CLEANING &amp; HYGIENE Chemicals</h1>
+        <p>Providing HALAL Certified and FOOD-grade Industrial CLEANING &amp; HYGIENE Chemicals for Industrial Hygiene and Food Safety | Trusted Since 2006</p>
+        <a class='cta-btn' href='#products'>Explore Products</a>
+      </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class='section' id='about'>
+      <div class='container'>
+        <h2 class='section-title'>About NASCO</h2>
+        <p class='section-subtitle'>Your trusted partner in industrial cleaning and hygiene solutions since 2006</p>
+        <div class='about-content'>
+          <div class='about-card fade-in'>
+            <h3>🏆 HALAL Certified</h3>
+            <p>All our products are HALAL certified and food-grade, ensuring the highest standards of quality and compliance for the food industry.</p>
+          </div>
+          <div class='about-card fade-in'>
+            <h3>🌍 Global Presence</h3>
+            <p>Available in Lahore, Faisalabad, Multan, Rawalpindi-Islamabad, Peshawar, Karachi, UAE, Sweden and UK. Serving customers worldwide.</p>
+          </div>
+          <div class='about-card fade-in'>
+            <h3>⚡ Industrial Grade</h3>
+            <p>Specialized industrial cleaning and hygiene chemicals designed for maximum efficiency and safety in professional environments.</p>
+          </div>
+          <div class='about-card fade-in'>
+            <h3>📧 24/7 Support</h3>
+            <p>Our store is open for shopping, exchanges, and bulk inquiries 24/7. Contact us anytime at Nsco.pk@gmail.com</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Features Section -->
+    <section class='section' id='features' style='background:var(--card-bg)'>
+      <div class='container'>
+        <h2 class='section-title'>Our Features</h2>
+        <p class='section-subtitle'>What makes NASCO the best choice for industrial cleaning solutions</p>
+        <div class='features-grid'>
+          <div class='feature-card fade-in'>
+            <div class='feature-icon'>✓</div>
+            <h3>Food-Grade Quality</h3>
+            <p>All products meet food-grade standards for safe use in food processing facilities</p>
+          </div>
+          <div class='feature-card fade-in'>
+            <div class='feature-icon'>🔬</div>
+            <h3>Scientifically Formulated</h3>
+            <p>Advanced formulations developed with cutting-edge chemical engineering</p>
+          </div>
+          <div class='feature-card fade-in'>
+            <div class='feature-icon'>💚</div>
+            <h3>Eco-Friendly Options</h3>
+            <p>Environmentally conscious products that deliver results without harm</p>
+          </div>
+          <div class='feature-card fade-in'>
+            <div class='feature-icon'>📦</div>
+            <h3>Bulk Orders Available</h3>
+            <p>Flexible packaging options from 500ml to 30 litres for all needs</p>
+          </div>
+          <div class='feature-card fade-in'>
+            <div class='feature-icon'>🚚</div>
+            <h3>Fast Delivery</h3>
+            <p>Quick and reliable delivery across Pakistan and international locations</p>
+          </div>
+          <div class='feature-card fade-in'>
+            <div class='feature-icon'>💯</div>
+            <h3>Quality Assured</h3>
+            <p>Rigorous quality control and testing on every product batch</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class='section' id='services'>
+      <div class='container'>
+        <h2 class='section-title'>Our Services</h2>
+        <p class='section-subtitle'>Comprehensive cleaning solutions for every industry</p>
+        <div class='about-content'>
+          <div class='about-card fade-in'>
+            <h3>🏭 Industrial Cleaning</h3>
+            <p>Specialized cleaning chemicals for factories, warehouses, and manufacturing facilities including CIP cleaners, degreasers, and sanitizers.</p>
+          </div>
+          <div class='about-card fade-in'>
+            <h3>🍽️ Food Industry Solutions</h3>
+            <p>Food-grade cleaning and sanitizing products for restaurants, catering services, and food processing plants compliant with safety standards.</p>
+          </div>
+          <div class='about-card fade-in'>
+            <h3>🏥 Healthcare Hygiene</h3>
+            <p>Medical-grade disinfectants, surgical scrubs, and instrument cleaning solutions for hospitals, clinics, and healthcare facilities.</p>
+          </div>
+          <div class='about-card fade-in'>
+            <h3>🚗 Automotive Care</h3>
+            <p>Complete car care range including car wash shampoos, interior cleaners, tire shine, dashboard polish, and engine degreasers.</p>
+          </div>
+          <div class='about-card fade-in'>
+            <h3>🏠 Home &amp; Office</h3>
+            <p>High-quality cleaning products for residential and commercial spaces including floor cleaners, bathroom cleaners, and disinfectants.</p>
+          </div>
+          <div class='about-card fade-in'>
+            <h3>🐄 Agricultural Applications</h3>
+            <p>Livestock hygiene products including cattle shampoo, sanitizers, and farm cleaning solutions for optimal animal health.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Products Section -->
+    <section class='section' id='products' style='background:var(--card-bg)'>
+      <div class='container'>
+        <h2 class='section-title'>Our Products</h2>
+        <p class='section-subtitle'>Browse our extensive range of industrial cleaning and hygiene chemicals</p>
+        
+        <!-- Search Bar -->
+        <div class='search-bar'>
+          <input class='search-input' id='searchInput' onkeyup='searchProducts()' placeholder='Search products...' type='text'/>
+          <div class='search-btn' onclick='searchProducts()'>🔍</div>
+        </div>
+        
+        <!-- Products Grid -->
+        <div class='products-grid' id='productsGrid'>
+          <!-- Product 1 -->
+          <div class='product-card fade-in' data-name='Nasco A-42 UltraSonic Cleaning Liquid'>
+            <img alt='Nasco A-42 UltraSonic Cleaning Liquid' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_923b90b7-23c0-424f-ae83-908db9fa54cd.png?v=1756899137&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco A-42 UltraSonic Cleaning Liquid | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20A-42%20UltraSonic%20Cleaning%20Liquid' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 2 -->
+          <div class='product-card fade-in' data-name='Nasco A-420 Alkaline Cleaner'>
+            <img alt='Nasco A-420 Alkaline Cleaner' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre.png?v=1757751068&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco A-420 Alkaline Cleaner - Non-Foaming Alkaline CIP Cleaner | 1Litre-20Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20A-420%20Alkaline%20Cleaner' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 3 -->
+          <div class='product-card fade-in' data-name='Nasco Acid-O-Clean'>
+            <img alt='Nasco Acid-O-Clean' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup_94916aec-d481-4869-998b-35c0361efef7.png?v=1757756622&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Acid-O-Clean - Non-Foaming Acidic CIP Cleaner | 1Litre-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Acid-O-Clean' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 4 -->
+          <div class='product-card fade-in' data-name='Nasco AERO-GEL'>
+            <img alt='Nasco AERO-GEL' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_49b0da57-f4cd-4890-8a2b-9fffc7f5634f.png?v=1758038515&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco AERO-GEL – Gel Air Freshener | 1 Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20AERO-GEL' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 5 -->
+          <div class='product-card fade-in' data-name='Nasco All in One Monthly Budget Bundle'>
+            <img alt='Nasco All in One Monthly Budget Bundle' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Bundle-with-phenyl.jpg?v=1752484948&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco All in One Monthly Budget Bundle | Pack of 6</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20All%20in%20One%20Monthly%20Budget%20Bundle' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 6 -->
+          <div class='product-card fade-in' data-name='Nasco All Purpose Car Cleaner & Disinfectant Spray'>
+            <img alt='Nasco All Purpose Car Cleaner' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_da6e2c0e-a772-42f8-a7fe-4cc466de7dc9.png?v=1758027743&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco All Purpose Car Cleaner &amp; Disinfectant Spray | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20All%20Purpose%20Car%20Cleaner%20and%20Disinfectant%20Spray' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 7 -->
+          <div class='product-card fade-in' data-name='Nasco All Purpose Car Cleaner Spray'>
+            <img alt='Nasco All Purpose Car Cleaner Spray' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_6fef688f-d085-4666-a176-e6d225511d2f.png?v=1758026198&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco All Purpose Car Cleaner Spray | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20All%20Purpose%20Car%20Cleaner%20Spray' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 8 -->
+          <div class='product-card fade-in' data-name='Nasco All Purpose Interior Cleaning & Disinfectant Gel'>
+            <img alt='Nasco All Purpose Interior Cleaning Gel' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_79a3ef74-c699-4dfd-82eb-2e30a3167943.png?v=1758033029&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco All Purpose Interior Cleaning &amp; Disinfectant Gel | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20All%20Purpose%20Interior%20Cleaning%20Gel' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 9 -->
+          <div class='product-card fade-in' data-name='Nasco Antibacterial Foaming Hand Soap'>
+            <img alt='Nasco Antibacterial Foaming Hand Soap' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Apple-New.png?v=1752400904&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Antibacterial Foaming Hand Soap with Pump Dispenser | Highly Concentrated - 500ml Makes 5 litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Antibacterial%20Foaming%20Hand%20Soap' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 10 -->
+          <div class='product-card fade-in' data-name='Nasco Black Garbage Liner Bags'>
+            <img alt='Nasco Black Garbage Liner Bags' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Apple_3de1556a-cd39-48c1-9eea-1d46afb848e9.png?v=1752154286&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Black Garbage Liner Bags for Dustbins – 5 Sizes | Heavy-Duty | 1 KG Pack</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Black%20Garbage%20Liner%20Bags' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 11 -->
+          <div class='product-card fade-in' data-name='Nasco C3 Cattle Shampoo'>
+            <img alt='Nasco C3 Cattle Shampoo' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre1.png?v=1760555859&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco C3 Cattle Shampoo, Sanitizer &amp; Deodorant | 1Litre-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20C3%20Cattle%20Shampoo' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 12 -->
+          <div class='product-card fade-in' data-name='Nasco Car Wash Shampoo Ceramic Coated'>
+            <img alt='Nasco Car Wash Shampoo Ceramic' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_f4096951-66e0-4de4-a5bc-03ff092d2eb7.png?v=1758007774&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Car Wash Shampoo Ceramic Coated | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Car%20Wash%20Shampoo%20Ceramic%20Coated' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 13 -->
+          <div class='product-card fade-in' data-name='Nasco Car Wash Shampoo Graphene Coated'>
+            <img alt='Nasco Car Wash Shampoo Graphene' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_621ae813-0ec3-4050-ad20-9ae20a32acd7.png?v=1758017636&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Car Wash Shampoo Graphene Coated | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Car%20Wash%20Shampoo%20Graphene%20Coated' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 14 -->
+          <div class='product-card fade-in' data-name='Nasco Car Wash Shampoo Mud Cleaner'>
+            <img alt='Nasco Car Wash Shampoo Mud' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_31649881-6084-4230-b13d-d53b7cba5d5f.png?v=1758023162&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Car Wash Shampoo Mud &amp; Heavy Dirt Cleaner | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Car%20Wash%20Shampoo%20Mud%20Cleaner' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 15 -->
+          <div class='product-card fade-in' data-name='Nasco Car Wash Shampoo Neutral'>
+            <img alt='Nasco Car Wash Shampoo Neutral' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_6fb64e7b-dc3f-4467-8f58-d83bf3845571.png?v=1758001825&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Car Wash Shampoo Neutral | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Car%20Wash%20Shampoo%20Neutral' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 16 -->
+          <div class='product-card fade-in' data-name='Nasco Car Wash Shampoo Silicone Coated'>
+            <img alt='Nasco Car Wash Shampoo Silicone' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-Litre.png?v=1758009519&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Car Wash Shampoo Silicone Coated | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Car%20Wash%20Shampoo%20Silicone%20Coated' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 17 -->
+          <div class='product-card fade-in' data-name='Nasco Car Wash Shampoo Snow Foam'>
+            <img alt='Nasco Car Wash Shampoo Snow Foam' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_e9bf4797-9398-4e0f-ad1d-f7cb4f9e636e.png?v=1758004185&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Car Wash Shampoo Snow Foam | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Car%20Wash%20Shampoo%20Snow%20Foam' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 18 -->
+          <div class='product-card fade-in' data-name='Nasco Car Wash Shampoo Waxed Coated'>
+            <img alt='Nasco Car Wash Shampoo Waxed' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_3a90d354-8d22-4df9-9d70-ecb486232d29.png?v=1758006062&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Car Wash Shampoo Waxed Coated | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Car%20Wash%20Shampoo%20Waxed%20Coated' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 19 -->
+          <div class='product-card fade-in' data-name='Nasco Car-Plus Car Washing Shampoo'>
+            <img alt='Nasco Car-Plus' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-New.png?v=1752319633&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Car-Plus Car Washing Shampoo | 500 ML</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Car-Plus%20Car%20Washing%20Shampoo' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 20 -->
+          <div class='product-card fade-in' data-name='Nasco CARPEX'>
+            <img alt='Nasco CARPEX' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_9f617283-99cf-4d4c-bc39-ed1ebd858f59.png?v=1758042896&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco CARPEX – Car Carpet Cleaning Shampoo | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20CARPEX' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 21 -->
+          <div class='product-card fade-in' data-name='Nasco CHLOR-S'>
+            <img alt='Nasco CHLOR-S' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_b92b5c51-f0d3-44ca-97ec-d700bc14ae5d.png?v=1756922209&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco CHLOR-S Cleaner &amp; Disinfectant for Blood Spills and Operation Rooms | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20CHLOR-S' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 22 -->
+          <div class='product-card fade-in' data-name='Nasco Chlorinall G'>
+            <img alt='Nasco Chlorinall G' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_eaf5ccf3-0c8f-40c2-9d67-0e79d128ca21.png?v=1760556120&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Chlorinall G – Foaming Chlorinated Cleaner | 1Litre-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Chlorinall%20G' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 23 -->
+          <div class='product-card fade-in' data-name='Nasco D-600'>
+            <img alt='Nasco D-600' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/D-600-New_cc2765c2-6073-4089-859b-62b358b5b436.png?v=1755439003&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco D-600 Ready-to-Use Surface Sanitizer | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20D-600' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 24 -->
+          <div class='product-card fade-in' data-name='Nasco DASHX'>
+            <img alt='Nasco DASHX' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_dc5b1023-3d78-47e1-af11-287507ffc891.png?v=1758036242&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco DASHX – Dashboard Cleaner &amp; Polish | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20DASHX' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 25 -->
+          <div class='product-card fade-in' data-name='Nasco Deamy'>
+            <img alt='Nasco Deamy' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_a7e0a3e9-d992-41e2-85e2-2448cbcad001.png?v=1756923969&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Deamy General Purpose Cleaner &amp; Disinfectant for Floors and Surfaces | 500Ml</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Deamy' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 26 -->
+          <div class='product-card fade-in' data-name='Nasco Deep Clean Power Pack'>
+            <img alt='Nasco Deep Clean Power Pack' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/rn-image_picker_lib_temp_d80cbae0-8d93-4db6-8c07-c28c9cd8260a.jpg?v=1755624262&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Deep Clean Power Pack | Saving Bundle 3 | Pack of 4</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Deep%20Clean%20Power%20Pack' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 27 -->
+          <div class='product-card fade-in' data-name='Nasco DEGRON'>
+            <img alt='Nasco DEGRON' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_24c441fc-c11a-4a4b-9780-a135a35f0849.png?v=1758045581&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco DEGRON – Car Engine Degreaser | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20DEGRON' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 28 -->
+          <div class='product-card fade-in' data-name='Nasco Drain-X'>
+            <img alt='Nasco Drain-X' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/New-Mockup_0bf3ad9b-6b98-4488-ae14-ab19126be9bf.png?v=1762076083&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Drain-X Heavy Duty Alkaline Drain Opener / Cleaner | 1Litre-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Drain-X' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 29 -->
+          <div class='product-card fade-in' data-name='Nasco Electro-D'>
+            <img alt='Nasco Electro-D' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500ml1.png?v=1756896513&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Electro-D Electrostatic Spray Solution – Environmental &amp; Air Decontaminant | 500Ml</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Electro-D' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 30 -->
+          <div class='product-card fade-in' data-name='Nasco Fabri-Bright'>
+            <img alt='Nasco Fabri-Bright' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/New-Mockup_cfd724b0-c36d-46e8-bd3a-74c68127a27a.png?v=1752322171&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Fabri-Bright Color Fastening Solution for Colored Clothes | 500 ML</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Fabri-Bright' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 31 -->
+          <div class='product-card fade-in' data-name='Nasco Fabri-Clean'>
+            <img alt='Nasco Fabri-Clean' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Fabri-Clean-new_73761dc1-0649-4a4f-a1a2-ff2769c1e035.png?v=1755439792&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Fabri-Clean Upholstery and Leather Cleaner | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Fabri-Clean' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 32 -->
+          <div class='product-card fade-in' data-name='Nasco Fabri-Softener'>
+            <img alt='Nasco Fabri-Softener' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_38c9302b-fd08-4b19-92ea-910939460116.png?v=1756835950&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Fabri-Softener Premium Fabric Conditioner | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Fabri-Softener' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 33 -->
+          <div class='product-card fade-in' data-name='Nasco Fabri-White'>
+            <img alt='Nasco Fabri-White' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Fabri-White_d1e223c5-dc6f-4404-acba-4b4396e6da9f.png?v=1752322692&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Fabri-White Whitening Solution for White Clothes | 500 ML</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Fabri-White' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 34 -->
+          <div class='product-card fade-in' data-name='Nasco Fabric Bleach'>
+            <img alt='Nasco Fabric Bleach' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500ml_8e437794-2c48-46a4-81a0-fd32bb7a9d1d.png?v=1756840802&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Fabric Bleach Fabric Whitener &amp; Stain Remover | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Fabric%20Bleach' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 35 -->
+          <div class='product-card fade-in' data-name='Nasco Fresh-Odor'>
+            <img alt='Nasco Fresh-Odor' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_5189fd54-1073-4ae5-9f86-8511b62e74e2.png?v=1752323230&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Fresh-Odor Air Freshener &amp; Odor Eliminator | 500 ML</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Fresh-Odor' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 36 -->
+          <div class='product-card fade-in' data-name='Nasco FRIGO'>
+            <img alt='Nasco FRIGO' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_9b19eee7-a379-4a28-b6c5-74f1551a5a68.png?v=1755502387&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco FRIGO Fridge, Freezer &amp; Ice Cleaner | 500Ml-5Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20FRIGO' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 37 -->
+          <div class='product-card fade-in' data-name='Nasco General Clean F'>
+            <img alt='Nasco General Clean F' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Floor-Cleaner_555c94b3-dce2-4f84-9a43-94470b97f707.png?v=1755501813&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco General Clean "F" Floor Cleaner | Highly Concentrated - 500Ml-5Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20General%20Clean%20F' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 38 -->
+          <div class='product-card fade-in' data-name='Nasco General Clean-DC'>
+            <img alt='Nasco General Clean-DC' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-5Litre_43de6a12-f3ab-4885-808a-660e8adb6c40.png?v=1756842381&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco General Clean-DC | Cleaner - Disinfectant - Fungicide | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20General%20Clean-DC' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 39 -->
+          <div class='product-card fade-in' data-name='Nasco GLOSSIQUE'>
+            <img alt='Nasco GLOSSIQUE' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_fd52ba46-9e8e-4d78-a086-83022891dac3.png?v=1758048180&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco GLOSSIQUE – Wax Polish Liquid | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20GLOSSIQUE' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 40 -->
+          <div class='product-card fade-in' data-name='Nasco Green Speckle'>
+            <img alt='Nasco Green Speckle' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_eadb44d5-321b-4066-87f3-3a7b80c0ac9e.png?v=1755504053&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Green Speckle Chlorinated Machine Dishwashing Compound | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Green%20Speckle' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 41 -->
+          <div class='product-card fade-in' data-name='Nasco Grill Clean'>
+            <img alt='Nasco Grill Clean' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_dd4f7da1-013c-4f81-910c-fb7fc4ca0571.png?v=1755503301&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Grill Clean Alkaline Oven and Grill Cleaner | 500Ml-5Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Grill%20Clean' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 42 -->
+          <div class='product-card fade-in' data-name='Nasco HEPA Filter Cleaner'>
+            <img alt='Nasco HEPA Filter Cleaner' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_e3d7126d-e61f-4ab8-9939-1e3fdc289146.png?v=1756920126&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco HEPA Filter Cleaner Specialized Cleaning Solution for HEPA &amp; Air Filters | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20HEPA%20Filter%20Cleaner' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 43 -->
+          <div class='product-card fade-in' data-name='Nasco Instru-Milk'>
+            <img alt='Nasco Instru-Milk' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_e9155969-cd86-41c3-bef0-947e0c5f85db.png?v=1756918300&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Instru-Milk Instrument Lubricant &amp; Corrosion Protector | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Instru-Milk' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 44 -->
+          <div class='product-card fade-in' data-name='Nasco IPA 70%'>
+            <img alt='Nasco IPA 70%' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup_9a122c82-114b-486c-ada3-927ce941990c.png?v=1757759040&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco IPA 70% Surface Disinfectant | 500Ml-20Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20IPA%2070' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 45 -->
+          <div class='product-card fade-in' data-name='Nasco KAS-Clean A & B'>
+            <img alt='Nasco KAS-Clean' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/IMG_9446.jpg?v=1748424805&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco KAS-Clean A &amp; B Cooling Pad Cleaner | 2 Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20KAS-Clean%20A%20and%20B' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 46 -->
+          <div class='product-card fade-in' data-name='Nasco L-Executive'>
+            <img alt='Nasco L-Executive' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups-500ml-pump.png?v=1756831086&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco L-Executive Liquid Hand Soap | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20L-Executive' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 47 -->
+          <div class='product-card fade-in' data-name='Nasco LEATHIQUE'>
+            <img alt='Nasco LEATHIQUE' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_62b0a78f-018b-4880-878f-3b35ace75138.png?v=1758044223&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco LEATHIQUE – Leather Cleaner &amp; Conditioner | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20LEATHIQUE' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 48 -->
+          <div class='product-card fade-in' data-name='Nasco Lime Scale Remover'>
+            <img alt='Nasco Lime Scale Remover' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_6072d516-49ec-4604-a249-aa2b6e092fdf.png?v=1752324882&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Lime Scale Remover &amp; Chrome Shiner | 500 ML</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Lime%20Scale%20Remover' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 49 -->
+          <div class='product-card fade-in' data-name='Nasco Liquid Laundry'>
+            <img alt='Nasco Liquid Laundry' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Liquid-Laundary_8bb52225-c643-4bbc-b978-3bd2a948e66d.png?v=1755502138&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Liquid Laundry Anti-Fungal and Anti-Bacterial | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Liquid%20Laundry' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 50 -->
+          <div class='product-card fade-in' data-name='Nasco LUCID'>
+            <img alt='Nasco LUCID' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_aefc4975-1413-4c1c-ab2d-f4944fbbab9f.png?v=1755502843&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco LUCID (Bathrooms and Kitchen) Tile &amp; Grout Cleaner | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20LUCID' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 51 -->
+          <div class='product-card fade-in' data-name='Nasco Lustrex'>
+            <img alt='Nasco Lustrex' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_a9360820-c640-4f1e-88d5-b530d18d6435.png?v=1755438434&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Lustrex Stainless Steel Rust Cleaner and Shiner | 500Ml-5Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Lustrex' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 52 -->
+          <div class='product-card fade-in' data-name='Nasco Marmitax'>
+            <img alt='Nasco Marmitax' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Dish-Wash-New_4d2661e9-2a09-40be-a772-e79b3bd88e95.png?v=1755439361&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Marmitax Dish Washing Liquid Detergent for Pots and Pans | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Marmitax' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 53 -->
+          <div class='product-card fade-in' data-name='Nasco Multi Purpose Cleaner'>
+            <img alt='Nasco Multi Purpose Cleaner' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_196ebe87-17a6-4012-b174-cd61e8005223.png?v=1752325532&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Multi Purpose Cleaner | 500 Ml</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Multi%20Purpose%20Cleaner' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 54 -->
+          <div class='product-card fade-in' data-name='Nasco Multi-Phen'>
+            <img alt='Nasco Multi-Phen' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Multi-Phen_942e3998-edf9-4da9-b66c-dadcd3d3a987.png?v=1755504318&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Multi-Phen Concentrated Phenyl | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Multi-Phen' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 55 -->
+          <div class='product-card fade-in' data-name='Nasco Neutra-Soak'>
+            <img alt='Nasco Neutra-Soak' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_9b498cfe-f50a-483a-8c6b-1fca0a908cc0.png?v=1756901661&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Neutra-Soak Pre-Soaking Solution for Medical Instruments | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Neutra-Soak' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 56 -->
+          <div class='product-card fade-in' data-name='Nasco PERACE'>
+            <img alt='Nasco PERACE' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_33e99e45-7522-466d-a92f-428881ee225d.png?v=1757773907&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco PERACE High-Level Disinfectant (HLD) for Instruments &amp; Surfaces | 500Ml-5Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20PERACE' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 57 -->
+          <div class='product-card fade-in' data-name='Nasco Power Force'>
+            <img alt='Nasco Power Force' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_65a3e8c1-a9b4-4cbd-9c9e-55efb2aaa395.png?v=1756894667&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Power Force Toilet &amp; Surface Cleaner – Thick Bleach Gel | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Power%20Force' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 58 -->
+          <div class='product-card fade-in' data-name='Nasco PRO-CLEAN'>
+            <img alt='Nasco PRO-CLEAN' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup_0a8c1c82-0c5e-428e-9c3a-53813302beae.png?v=1758538721&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco PRO-CLEAN Chlorinated Foaming Drain Cleaner &amp; Sanitizer | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20PRO-CLEAN' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 59 -->
+          <div class='product-card fade-in' data-name='Nasco PRO-SCRUB'>
+            <img alt='Nasco PRO-SCRUB' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_1a60744f-bb9e-45bb-8a9f-aa6a5c6504fa.png?v=1756831346&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco PRO-SCRUB Surgical Scrub Soap – Antimicrobial Hand &amp; Skin Cleanser | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20PRO-SCRUB' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 60 -->
+          <div class='product-card fade-in' data-name='Nasco PVC & uPVC Wall Panel Cleaner'>
+            <img alt='Nasco PVC Wall Panel Cleaner' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_2ae6a3ab-b653-452a-8e1b-d0d751dc8d5c.png?v=1752326009&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco PVC &amp; uPVC Wall Panel Cleaner | 500 ML</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20PVC%20and%20uPVC%20Wall%20Panel%20Cleaner' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 61 -->
+          <div class='product-card fade-in' data-name='Nasco RIMXEL'>
+            <img alt='Nasco RIMXEL' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_1ca7d951-7857-4b31-b1ee-705e86a6b704.png?v=1758037829&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco RIMXEL – Rim Cleaner, Rust Remover &amp; Shiner | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20RIMXEL' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 62 -->
+          <div class='product-card fade-in' data-name='Nasco RUBRIX'>
+            <img alt='Nasco RUBRIX' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_4c62e473-a806-4721-b677-a2f160ade34b.png?v=1758039986&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco RUBRIX – Tire Cleaner &amp; Shiner | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20RUBRIX' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 63 -->
+          <div class='product-card fade-in' data-name='Nasco Safon'>
+            <img alt='Nasco Safon' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml-Pump.png?v=1758536822&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Safon Food-safe &amp; food-grade Liquid Hand Soap | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Safon' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 64 -->
+          <div class='product-card fade-in' data-name='Nasco Sani-Floor'>
+            <img alt='Nasco Sani-Floor' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup.png?v=1752400828&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Sani-Floor Disinfectant &amp; Cleaner | 500 ML</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Sani-Floor' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 65 -->
+          <div class='product-card fade-in' data-name='Nasco SANI-KLEAN'>
+            <img alt='Nasco SANI-KLEAN' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/500ML.png?v=1761475663&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco SANI-KLEAN – Food-Grade Antimicrobial Solution | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20SANI-KLEAN' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 66 -->
+          <div class='product-card fade-in' data-name='Nasco Sanifect Bathroom Cleaner'>
+            <img alt='Nasco Sanifect Bathroom Cleaner' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Final.png?v=1755501420&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Sanifect Bathroom Cleaner | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Sanifect%20Bathroom%20Cleaner' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 67 -->
+          <div class='product-card fade-in' data-name='Nasco Sanifect Toilet Cleaner'>
+            <img alt='Nasco Sanifect Toilet Cleaner' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/mockup.jpg?v=1748431822&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Sanifect Toilet Cleaner Disinfectant Bathroom Cleaner | 1 Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Sanifect%20Toilet%20Cleaner' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 68 -->
+          <div class='product-card fade-in' data-name='Nasco Sanigel'>
+            <img alt='Nasco Sanigel' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_39a794d2-6dff-43d7-84e1-406c99db01d0.png?v=1755502593&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Sanigel 80% Alcohol Hand Sanitiser | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Sanigel' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 69 -->
+          <div class='product-card fade-in' data-name='Nasco Sodium Hypochlorite'>
+            <img alt='Nasco Sodium Hypochlorite' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-10Litre_a4177244-928b-4cbb-bf29-5322b24adf13.png?v=1761156719&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Sodium Hypochlorite – 12% Active Chlorine | 5Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Sodium%20Hypochlorite' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 70 -->
+          <div class='product-card fade-in' data-name='Nasco Solar Panel Cleaner'>
+            <img alt='Nasco Solar Panel Cleaner' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Solar-Clean_84fe8103-debc-44b6-a687-40b98fd8db81.png?v=1752326479&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Solar Panel Cleaner | Highly Concentrated - 1 Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Solar%20Panel%20Cleaner' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 71 -->
+          <div class='product-card fade-in' data-name='Nasco TARONIX'>
+            <img alt='Nasco TARONIX' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_f66b89a9-dd3d-4367-893b-10fb4ca12c04.png?v=1758047122&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco TARONIX – Tar &amp; Glue Remover | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20TARONIX' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 72 -->
+          <div class='product-card fade-in' data-name='Nasco TERMI-SHIELD'>
+            <img alt='Nasco TERMI-SHIELD' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Spray-Mockup.png?v=1757673575&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco TERMI-SHIELD – Odorless Termite Killer – Wood Protection &amp; Pest Control | 500Ml</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20TERMI-SHIELD' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 73 -->
+          <div class='product-card fade-in' data-name='Nasco Thermo-Guard'>
+            <img alt='Nasco Thermo-Guard' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_1ab14a01-e9a0-410d-8489-896e5e2f4bae.png?v=1758041396&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Thermo-Guard – Anti-Rust &amp; Anti-Freeze Radiator Coolant | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Thermo-Guard' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 74 -->
+          <div class='product-card fade-in' data-name='Nasco TIREX'>
+            <img alt='Nasco TIREX' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-1Litre_bc43caf7-29a5-4dfb-89fb-6e972b3c555b.png?v=1758034894&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco TIREX – Car Wheel Cleaner | 1Litre-30Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20TIREX' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 75 -->
+          <div class='product-card fade-in' data-name='Nasco Ultimate Clean Trio'>
+            <img alt='Nasco Ultimate Clean Trio' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/rn-image_picker_lib_temp_6fe1c601-babe-4f44-98e2-7e4929ab316d.jpg?v=1755625362&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Ultimate Clean Trio | Saving Bundle | Pack of 3</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Ultimate%20Clean%20Trio' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 76 -->
+          <div class='product-card fade-in' data-name='Nasco Wood Glow'>
+            <img alt='Nasco Wood Glow' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockups_e4080b5d-ee56-4c63-b753-30d790e451bf.png?v=1755503784&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Wood Glow Premium Wood Polish Spray | 500Ml-5Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Wood%20Glow' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 77 -->
+          <div class='product-card fade-in' data-name='Nasco Ultimate Home Cleaning Bundle'>
+            <img alt='Nasco Ultimate Home Cleaning Bundle' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/rn-image_picker_lib_temp_61009f5d-5add-4f29-8378-f893c030bceb.jpg?v=1755719320&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Ultimate Home Cleaning Bundle | Pack of 6</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Ultimate%20Home%20Cleaning%20Bundle' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 78 -->
+          <div class='product-card fade-in' data-name='Nasco Ultra-Gel'>
+            <img alt='Nasco Ultra-Gel' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Mockup-500Ml_d72ce0f0-22d4-416d-9da6-526c622c4f8f.png?v=1756906217&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Ultra-Gel High-Quality Ultrasound Gel | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Ultra-Gel' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 79 -->
+          <div class='product-card fade-in' data-name='Nasco White Distilled Vinegar'>
+            <img alt='Nasco White Distilled Vinegar' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/Vinegar.png?v=1755505065&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco White Distilled Vinegar | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20White%20Distilled%20Vinegar' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+          
+          <!-- Product 80 -->
+          <div class='product-card fade-in' data-name='Nasco Windeze'>
+            <img alt='Nasco Windeze' class='product-img' loading='lazy' src='https://nscohygiene.com/cdn/shop/files/New-Mockup_0a36c11d-e41f-4f39-a187-6389cc6bd7fc.png?v=1755504822&amp;width=360'/>
+            <div class='product-info'>
+              <h3 class='product-name'>Nasco Windeze Glass &amp; Multi-Surface Cleaner | 500Ml-10Litre</h3>
+              <a class='whatsapp-btn' href='https://wa.me/923321444065?text=Hi,%20I%20am%20interested%20in%20Nasco%20Windeze' target='_blank'>💬 WhatsApp Inquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section class='section' id='testimonials'>
+      <div class='container'>
+        <h2 class='section-title'>What Our Clients Say</h2>
+        <p class='section-subtitle'>Trusted by businesses across Pakistan and internationally</p>
+        <div class='testimonials-grid'>
+          <div class='testimonial-card fade-in'>
+            <p class='testimonial-text'>NSCO products have revolutionized our cleaning operations. The food-grade quality gives us complete peace of mind in our food processing facility.</p>
+            <div class='testimonial-author'>Ahmed Khan</div>
+            <div class='testimonial-role'>Food Processing Manager, Lahore</div>
+          </div>
+          <div class='testimonial-card fade-in'>
+            <p class='testimonial-text'>Outstanding product quality and customer service. NSCO has been our trusted partner for over 5 years. Their chemicals are reliable and effective.</p>
+            <div class='testimonial-author'>Sara Malik</div>
+            <div class='testimonial-role'>Operations Director, Karachi</div>
+          </div>
+          <div class='testimonial-card fade-in'>
+            <p class='testimonial-text'>The best cleaning solutions in the market. Fast delivery, competitive prices, and HALAL certification make NSCO our first choice for all hygiene needs.</p>
+            <div class='testimonial-author'>Muhammad Ali</div>
+            <div class='testimonial-role'>Restaurant Owner, Islamabad</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    
+    <!-- Footer -->
+    <footer class='footer'>
+      <div class='container'>
+        <div class='footer-grid'>
+          <div class='footer-col'>
+            <h3>About NSCO</h3>
+            <p>Providing HALAL Certified and FOOD-grade Industrial CLEANING &amp; HYGIENE Chemicals for Industrial Hygiene and Food Safety. Trusted Since 2006.</p>
+          </div>
+          <div class='footer-col'>
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href='#home'>Home</a></li>
+              <li><a href='#about'>About</a></li>
+              <li><a href='#products'>Products</a></li>
+              <li><a href='#contact'>Contact</a></li>
+            </ul>
+          </div>
+          <div class='footer-col'>
+            <h3>Services</h3>
+            <ul>
+              <li><a href='#services'>Industrial Cleaning</a></li>
+              <li><a href='#services'>Food Industry Solutions</a></li>
+              <li><a href='#services'>Healthcare Hygiene</a></li>
+              <li><a href='#services'>Automotive Care</a></li>
+            </ul>
+          </div>
+          <div class='footer-col'>
+            <h3>Contact Info</h3>
+            <ul>
+              <li>📱 +92 332 1444065</li>
+              <li>✉️ Nsco.pk@gmail.com</li>
+              <li>🌍 Pakistan, UAE, Sweden, UK</li>
+              <li>🕐 24/7 Available</li>
+            </ul>
+          </div>
+        </div>
+        <div class='footer-bottom'>
+          <p>Copyright © 2025 NASCO. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    
+    <!-- Back to Top Button -->
+    <div class='back-to-top' id='backToTop' onclick='scrollToTop()'>
+      ↑
+    </div>
+    
+    <!-- Blogger Required Tags -->
+    <b:section class='main' id='main' showaddelement='no'>
+      <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' visible='true'>
+        <b:includable id='main' var='top'>
+          <!-- Blog content will be rendered here by Blogger -->
+        </b:includable>
+      </b:widget>
+    </b:section>
+    
+    <!-- Inline JavaScript (Compressed) -->
+    <script>/*<![CDATA[*/
+    // Theme Toggle
+    const themeToggle=document.getElementById('themeToggle');const themeIcon=document.getElementById('themeIcon');const savedTheme=localStorage.getItem('theme')||'light';document.documentElement.setAttribute('data-theme',savedTheme);themeIcon.textContent=savedTheme==='dark'?'☀️':'🌙';function toggleTheme(){const currentTheme=document.documentElement.getAttribute('data-theme');const newTheme=currentTheme==='light'?'dark':'light';document.documentElement.setAttribute('data-theme',newTheme);themeIcon.textContent=newTheme==='dark'?'☀️':'🌙';localStorage.setItem('theme',newTheme)}
+    
+    // Mobile Menu
+    const menuBtn=document.getElementById('menuBtn');const nav=document.getElementById('nav');function toggleMenu(){nav.classList.toggle('active')}document.querySelectorAll('.nav a').forEach(link=>{link.addEventListener('click',()=>{nav.classList.remove('active')})});
+    
+    // Smooth Scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor=>{anchor.addEventListener('click',function(e){e.preventDefault();const target=document.querySelector(this.getAttribute('href'));if(target){target.scrollIntoView({behavior:'smooth',block:'start'})}})});
+    
+    // Back to Top
+    const backToTop=document.getElementById('backToTop');window.addEventListener('scroll',()=>{if(window.pageYOffset>300){backToTop.classList.add('show')}else{backToTop.classList.remove('show')}});function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'})}
+    
+    // Search Products
+    function searchProducts(){const input=document.getElementById('searchInput').value.toLowerCase();const cards=document.querySelectorAll('.product-card');cards.forEach(card=>{const name=card.getAttribute('data-name').toLowerCase();if(name.includes(input)){card.style.display='block'}else{card.style.display='none'}})}
+    
+    // Lazy Load Images
+    if('IntersectionObserver'in window){const imageObserver=new IntersectionObserver((entries,observer)=>{entries.forEach(entry=>{if(entry.isIntersecting){const img=entry.target;img.classList.add('loaded');observer.unobserve(img)}})});document.querySelectorAll('img[loading="lazy"]').forEach(img=>{imageObserver.observe(img)})}
+    
+    // Fade-in Animation on Scroll
+    const fadeElements=document.querySelectorAll('.fade-in');const fadeObserver=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.style.opacity='1';entry.target.style.transform='translateY(0)'}})},{threshold:0.1});fadeElements.forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity 0.6s ease-out, transform 0.6s ease-out';fadeObserver.observe(el)});
+    
+    // Form Submission (Blogger Compatible)
+    document.querySelector('.contact-form form').addEventListener('submit',function(e){e.preventDefault();alert('Thank you for your message! We will get back to you soon.');this.reset()});
+    /*]]>*/</script>
+  </body>
+</html>
